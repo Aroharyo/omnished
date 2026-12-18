@@ -2,34 +2,38 @@
 <h1 align="center">OmniShed <sub><sup>DataShed</sup></sub></h1>
 <p align="center"><b>Centralize data. Preserve knowledge. Accelerate discovery.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omnished/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-2.1-0AA9C0?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omnished/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-2.1-12A08A?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
-  <img alt="Offline first" src="https://img.shields.io/badge/offline-first-0AA9C0?style=flat-square">
+  <img alt="Offline first" src="https://img.shields.io/badge/offline-first-12A08A?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-CONNECT-33434F?style=flat-square">
 </p>
 
-The geological database of the Omni Platform: one checked, approved and shared store for drillholes, surface samples, assays and QAQC. Data is checked at the door, reviewed and approved before it is committed, and read directly by OmniGIS, Omni3Dx and OmniSyte.
+The geological database of the Omni Platform: one checked, approved and shared store for drillholes, surface data, samples, assays and QAQC. Data is checked at the door, reviewed and approved before it is committed, and kept in one plain SQLite file per project that OmniGIS opens directly; drillhole file sets go to Omni3Dx and OmniSyte.
 
 ## Download
 
-The first public release is being prepared. Its installer and user guide will appear on the Releases page.
+The first public release is being prepared. Its installer, checksum and IT pack will appear on the Releases page.
 
 **→ [Latest release](https://github.com/Aroharyo/omnished/releases/latest)** · [All releases](https://github.com/Aroharyo/omnished/releases) · [What's new](CHANGELOG.md)
 
 ## What it does
 
-- **Checked at the door:** 42 rules on every import (intervals, overlaps, gaps, depths, sample IDs, codes).
-- **Lab certificates read as they come,** with QAQC on arrival: standards, blanks and duplicates.
-- **Submit, review, commit:** field packages from OmniField and other loggers go through an inbox and an approval step.
-- **8 user roles,** from administrator to guest, with an audit trail of changes.
-- **Ask without SQL:** queries and dashboards for the people who need answers, not syntax.
+- **Checked at the door:** 42 rules on every import (intervals, overlaps, gaps, depths, surveys, sample IDs, codes), bulk fixes, and a validation report in Excel, Word or PDF.
+- **Lab certificates read as they come:** ALS, Intertek and Geoservices layouts and one-row-per-sample tables read directly, any other layout mapped once; the laboratory's value is kept beside the cleaned one; lab QC on arrival.
+- **QAQC page:** standards with control charts, blanks, duplicates, insertion rates, and a check that every sample has an assay.
+- **Submit, review, commit:** geologists import their logging workbooks (Excel templates or OmniField exports), fix the issues and submit; the database manager reviews and commits.
+- **One file per project, no server:** a plain SQLite database, plus Excel and Access viewer copies for the team, shared through OneDrive, SharePoint or a network folder.
+- **8 user roles,** from administrator to guest, with an audit trail of every change.
+- **Ask without SQL:** a query builder with joins and saved query tables, configurable dashboards and a map.
 - **Big data sets:** tested with 1.2 million rows.
 
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- 8 GB RAM
+- 8 GB RAM or more (a 485,000-row project uses about 1 GB)
 - No admin rights needed (per-user install)
+- For teams: a shared folder (OneDrive, SharePoint or a network share)
+- Optional: the Microsoft Access Database Engine, for the Access viewer copy (without it, the Excel copy and an Access build kit are written)
 
 ## Install and update
 
@@ -40,11 +44,11 @@ The first public release is being prepared. Its installer and user guide will ap
 
 ## User guide
 
-The user guide (PDF) is attached to each release, next to the installer.
+A user guide is in preparation. Until then, each page of the app explains its steps, and the IT pack on each release covers installation, network use and security.
 
 ## Your data
 
-Offline by default: no account, no licence server, no telemetry and no automatic updates. Online features (base maps, look-ups) work only in the network mode you choose, every web request is written to a log you can read in the app, and an IT policy file can lock the mode.
+Offline by default: no account, no licence server, no telemetry and no automatic updates. The only online feature is background maps on the dashboard; it works only in the network mode you choose, every web request is written to a log you can read in the app, and an IT policy file can lock the mode. Passwords are stored with PBKDF2 (600,000 rounds).
 
 ## Part of the Omni Platform
 
