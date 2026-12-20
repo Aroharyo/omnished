@@ -2,7 +2,7 @@
 <h1 align="center">OmniShed <sub><sup>DataShed</sup></sub></h1>
 <p align="center"><b>Centralize data. Preserve knowledge. Accelerate discovery.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omnished/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-2.1-12A08A?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omnished/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-2.1.1-12A08A?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-12A08A?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-CONNECT-33434F?style=flat-square">
@@ -12,7 +12,7 @@ The geological database of the Omni Platform: one checked, approved and shared s
 
 ## Download
 
-The first public release is being prepared. Its installer, checksum and IT pack will appear on the Releases page.
+Download `OmniShed-Setup-2.1.1.exe` from the latest release below; it comes with an invented demo project ("Bukit Hijau") so you can try every page without your own data.
 
 **→ [Latest release](https://github.com/Aroharyo/omnished/releases/latest)** · [All releases](https://github.com/Aroharyo/omnished/releases) · [What's new](CHANGELOG.md)
 

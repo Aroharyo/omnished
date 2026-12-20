@@ -5,7 +5,15 @@ User-facing release notes, newest first. Each version's installer is on the
 
 ## [Unreleased]
 
-The first public release is being prepared. It will be version 2.1 (internal release of 4 December 2026, below).
+## 2.1.1 — 20 December 2026 (first public release)
+
+The first public download. Same features as 2.1 below, prepared for release:
+- The built-in demo is now an invented project, **Bukit Hijau**: its names, people, locations, lab references and results
+  are all made up.
+- The installer shows a licence agreement. Your projects, database files and settings are unchanged.
+
+**Download:** `OmniShed-Setup-2.1.1.exe` (per-user install, no admin rights), checked with `SHA256SUMS.txt`; for IT,
+`OmniShed-2.1.1-IT_Pack.zip`.
 
 ## 2.1 — 4 December 2026 (internal)
 
